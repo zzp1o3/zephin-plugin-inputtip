@@ -1,7 +1,7 @@
 # 输入法光标（Zephin 插件）
 
-- 插件 ID：`com.zephin.inputtip-cursor` · 版本：`1.0.1`
-- 从 Zephin 安装：在「插件市场 → 社区下载」粘贴 `https://github.com/zzp1o3/zephin-plugin-inputtip`，或下载本仓库 Latest Release 的 `zephin-plugin-inputtip-1.0.1-windows-x64.zip` 离线安装。
+- 插件 ID：`com.zephin.inputtip-cursor` · 版本：`1.0.2`
+- 从 Zephin 安装：在「插件市场」输入 `https://github.com/zzp1o3/zephin-plugin-inputtip`，或下载本仓库 Latest Release 的 `zephin-plugin-inputtip-1.0.2-windows-x64.zip` 离线安装。
 
 按当前输入法状态（大写锁定 > 中文 > 英文）把 17 个系统光标角色替换为对应素材目录里的 `.cur` / `.ani` 文件；
 停用或退出时通过 `SystemParametersInfo(SPI_SETCURSORS)` 让 Windows 按注册表重载用户原本的光标方案。

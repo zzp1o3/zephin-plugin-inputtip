@@ -3,7 +3,7 @@
   "id": "com.zephin.inputtip-cursor",
   "name": "输入法光标",
   "description": "按中英文输入法状态和 Caps Lock 切换整套系统鼠标光标（内置 Bibata-Modern 24px 三色光标素材）。",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "min_host_version": "0.1.0",
   "author": {
     "name": "Zephin",
@@ -21,6 +21,7 @@
     "system.cursors",
     "storage"
   ],
+  "requires": [],
   "contributes": {
     "pages": [
       {
@@ -69,6 +70,12 @@
             "id": "restore",
             "label": "立即还原系统光标",
             "command": "restore"
+          },
+          {
+            "type": "button",
+            "id": "open_cursor_root",
+            "label": "打开素材根目录",
+            "command": "open_cursor_root"
           }
         ]
       }
