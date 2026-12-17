@@ -23,3 +23,7 @@
 - 协议：stdin/stdout JSON Lines（JSON-RPC 2.0）
 - 命令：`restore`（立即还原系统光标）、`open_cursor_root`（打开素材根目录）；命令行 `--selftest` / `--apply CN|EN|Caps` / `--restore` 供排障
 - 插件代码：Rust，位于 Zephin 仓库 `plugins-src/inputtip-cursor`
+
+## 更新记录
+
+- **v1.0.1**：更新 README 文档说明，验证 Zephin 插件市场的在线检查更新 / 更新流程。
