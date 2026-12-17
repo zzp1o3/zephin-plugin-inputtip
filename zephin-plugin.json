@@ -1,0 +1,77 @@
+{
+  "api_version": 1,
+  "id": "com.zephin.inputtip-cursor",
+  "name": "输入法光标",
+  "description": "按中英文输入法状态和 Caps Lock 切换整套系统鼠标光标（内置 Bibata-Modern 24px 三色光标素材）。",
+  "version": "1.0.0",
+  "min_host_version": "0.1.0",
+  "author": {
+    "name": "Zephin",
+    "github": "zzp1o3"
+  },
+  "repo": "https://github.com/zzp1o3/zephin-plugin-inputtip",
+  "license": "MIT",
+  "icon": "",
+  "runtime": {
+    "kind": "native",
+    "entry": "plugin.exe",
+    "args": []
+  },
+  "permissions": [
+    "system.cursors",
+    "storage"
+  ],
+  "contributes": {
+    "pages": [
+      {
+        "id": "main",
+        "title": "输入法光标",
+        "icon": "cursor",
+        "settings": [
+          {
+            "type": "switch",
+            "key": "enabled",
+            "label": "启用输入法光标",
+            "hint": "按输入法状态自动切换系统光标（总开关）",
+            "default": true
+          },
+          {
+            "type": "text",
+            "key": "cursor_root",
+            "label": "素材根目录",
+            "hint": "留空使用插件内置的 Bibata-Modern 24px 素材",
+            "default": "",
+            "placeholder": "留空 = 使用内置素材"
+          },
+          {
+            "type": "text",
+            "key": "cursor_cn",
+            "label": "中文输入光标",
+            "hint": "相对素材根目录的子目录名，或绝对路径",
+            "default": "绿色-24px"
+          },
+          {
+            "type": "text",
+            "key": "cursor_en",
+            "label": "英文输入光标",
+            "hint": "相对素材根目录的子目录名，或绝对路径",
+            "default": "蓝色-24px"
+          },
+          {
+            "type": "text",
+            "key": "cursor_caps",
+            "label": "大写锁定光标",
+            "hint": "相对素材根目录的子目录名，或绝对路径",
+            "default": "红色-24px"
+          },
+          {
+            "type": "button",
+            "id": "restore",
+            "label": "立即还原系统光标",
+            "command": "restore"
+          }
+        ]
+      }
+    ]
+  }
+}
